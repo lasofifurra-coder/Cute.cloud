@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: 'Comic Neue', 'Comic Neue', cursive;
+    background: linear-gradient(135deg, #a0d2ff, #e0f7ff);
+    color: #4a4e69;
+    text-align: center;
+}
+
+.cloud-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://www.transparenttextures.com/patterns/clouds.png');
+    opacity: 0.2;
+    pointer-events: none;
+    z-index: 0;
+}
+
+header h1 {
+    font-size: 3rem;
+    background: white;
+    display: inline-block;
+    padding: 0 20px;
+    border-radius: 60px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.game-grid {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin: 2rem;
+    z-index: 2;
+}
+
+.game-card {
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(8px);
+    border-radius: 40px;
+    padding: 1rem 2rem;
+    width: 200px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-10px);
+}
+
+.play-btn, .back-btn {
+    background: #ffb7c5;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.game-area {
+    background: rgba(255,255,255,0.7);
+    border-radius: 50px;
+    margin: 2rem auto;
+    width: 80%;
+    min-height: 300px;
+    padding: 1rem;
+}

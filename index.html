@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cute Cloud - Juegos en la nube</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cloud-bg"></div>
+    <header>
+        <h1>☁️ Cute Cloud ☁️</h1>
+        <p>¡Juega desde tu nube favorita!</p>
+    </header>
+
+    <main>
+        <div class="game-grid">
+            <div class="game-card" data-game="clicker">
+                <h3>☁️ Cloud Clicker</h3>
+                <p>Haz clic en la nube</p>
+                <button class="play-btn">Jugar</button>
+            </div>
+            <div class="game-card" data-game="memory">
+                <h3>🧠 Memoria Fluffy</h3>
+                <p>Encuentra las nubes iguales</p>
+                <button class="play-btn">Jugar</button>
+            </div>
+        </div>
+
+        <div id="game-area" class="game-area">
+            <div id="game-content"></div>
+            <button id="back-btn" class="back-btn">← Volver al inicio</button>
+        </div>
+    </main>
+
+    <footer>✨ Hecho con ☁️ para Cute Cloud ✨</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
